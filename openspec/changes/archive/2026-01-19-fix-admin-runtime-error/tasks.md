@@ -1,0 +1,8 @@
+- [x] Check if tables exist by querying them (or trying to). <!-- id: check-tables -->
+- [x] Apply `supabase/migration_integrate_admin.sql` if tables are missing. <!-- id: apply-migration -->
+- [x] Verify `getDashboardStats` returns valid data. <!-- id: verify-dashboard -->
+- [x] Verify CRUD for Carousel. <!-- id: verify-carousel -->
+- [x] Verify CRUD for Partners. <!-- id: verify-partners -->
+- [x] Verify CRUD for Portfolio. <!-- id: verify-portfolio -->
+- [x] Verify CRUD for Messages. <!-- id: verify-messages -->
+- [x] Verify CRUD for Settings. <!-- id: verify-settings -->
