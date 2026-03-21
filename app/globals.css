@@ -4,8 +4,8 @@
   --font-anton: var(--font-anton);
   --font-inter: var(--font-inter);
 
-  --color-neon: #DFFF00;
-  --color-background: #0a0a0a;
+  --color-neon: #eeff3c;
+  --color-background: #272526;
   --color-foreground: #ededed;
   --color-card: #1E1E1E;
 
@@ -14,7 +14,7 @@
 }
 
 :root {
-  --background: #0a0a0a;
+  --background: #272526;
   --foreground: #ededed;
 }
 

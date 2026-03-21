@@ -13,14 +13,14 @@ export function HeroCarousel({ items = [] }: { items?: any[] }) {
         <section className="relative h-screen w-full overflow-hidden bg-black flex items-center justify-center">
             {bgImage && (
                 <div
-                    className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-60"
+                    className="absolute inset-0 bg-cover bg-center bg-no-repeat"
                     style={{ backgroundImage: `url(${bgImage})` }}
                 />
             )}
 
-            <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/50" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/50 hidden" />
 
-            <div className="container relative z-10 px-4 text-center">
+            <div className="container relative z-10 px-4 text-center hidden">
                 <motion.div
                     initial={{ opacity: 0, y: 50 }}
                     animate={{ opacity: 1, y: 0 }}

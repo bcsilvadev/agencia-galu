@@ -18,9 +18,9 @@ export default async function Home() {
   return (
     <div className="flex flex-col">
       <HeroCarousel items={carouselItems} />
+      <AboutSection stats={stats} />
       <PartnerTicker partners={partners} />
       <PortfolioGrid items={portfolioItems} />
-      <AboutSection stats={stats} />
       <ContactForm />
     </div>
   );

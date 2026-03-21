@@ -36,14 +36,12 @@ export function ContactForm() {
         <section id="contact" className="py-24 bg-black relative overflow-hidden">
             <div className="absolute top-0 right-0 w-1/3 h-full bg-neon/5 blur-[100px]" />
 
+            <h2 className="container mx-auto px-4 font-display text-5xl md:text-5xl uppercase text-white leading-tight text-center mb-12">
+                Preencha o formulário <span className="text-neon">e tire suas dúvidas!</span>
+            </h2>
             <div className="container mx-auto px-4 relative z-10">
-                <div className="grid lg:grid-cols-2 gap-16 items-center">
+                <div className="grid lg:grid-cols-2 gap-16">
                     <div>
-                        <h2 className="font-display text-5xl md:text-7xl uppercase text-white leading-tight">
-                            Curtiu? <br />
-                            Vamos <span className="text-neon">Impactar</span><br />
-                            Juntos
-                        </h2>
                         <p className="mt-6 text-gray-400 text-lg max-w-md">
                             Entre em contato e descubra como podemos elevar o nível da sua marca com estratégias ousadas.
                         </p>
