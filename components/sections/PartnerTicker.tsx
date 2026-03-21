@@ -6,7 +6,7 @@ export function PartnerTicker({ partners = [] }: { partners?: any[] }) {
     if (partners.length === 0) return null;
 
     return (
-        <section id="partners" className="bg-neon border-y border-black">
+        <section id="impact" className="bg-neon/90 border-y border-black">
             <div className="overflow-hidden whitespace-nowrap flex">
                 <div className="flex min-w-full" aria-hidden="true">
                     {partners.map((partner, i) => (

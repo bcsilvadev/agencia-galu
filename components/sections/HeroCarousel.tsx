@@ -10,7 +10,7 @@ export function HeroCarousel({ items = [] }: { items?: any[] }) {
     const title = activeItem ? activeItem.title : "Ideias que Cantam Mais Alto";
 
     return (
-        <section className="relative h-screen w-full overflow-hidden bg-black flex items-center justify-center">
+        <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
             {bgImage && (
                 <div
                     className="absolute inset-0 bg-cover bg-center bg-no-repeat"

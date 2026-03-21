@@ -11,7 +11,7 @@ export async function Footer() {
     const linkedinLink = settings.linkedin || '#';
 
     return (
-        <footer className="bg-neon w-full border-t border-white/10 pt-16 pb-8">
+        <footer className="bg-neon w-full border-t border-white/10 pb-8">
             <div className="container mx-auto px-4">
                 <div className="mb-12 flex flex-col items-center justify-between gap-8 md:flex-column">
                     <figure className="overflow-hidden">

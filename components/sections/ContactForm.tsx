@@ -1,12 +1,7 @@
-
 'use client';
-import React from 'react';
-import { Button } from '../ui/Button';
-import { Input } from '../ui/Input';
-import { Card } from '../ui/Card';
-
+import React, { useState } from 'react';
+import { Phone, Mail, Home, Clock } from 'lucide-react';
 import { submitMessage } from '@/app/actions';
-import { useState } from 'react';
 
 export function ContactForm() {
     const [loading, setLoading] = useState(false);
@@ -22,8 +17,6 @@ export function ContactForm() {
                 setStatus({ error: result.error });
             } else {
                 setStatus({ success: result.success });
-                // Optional: Reset form here if accessing via ref,/ or just let user see success
-                // formRef.current?.reset(); 
             }
         } catch (e) {
             setStatus({ error: 'Erro inesperado. Tente novamente.' });
@@ -32,50 +25,165 @@ export function ContactForm() {
         }
     }
 
-    return (
-        <section id="contact" className="py-24 bg-black relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-1/3 h-full bg-neon/5 blur-[100px]" />
+    const inputClasses = "w-full bg-white text-black px-6 py-4 rounded-full font-sans italic font-bold placeholder:text-black placeholder:italic placeholder:font-bold focus:outline-none focus:ring-2 focus:ring-black transition-all";
+    const textareaClasses = "w-full bg-white text-black px-6 py-4 rounded-3xl font-sans italic font-bold placeholder:text-black placeholder:italic placeholder:font-bold focus:outline-none focus:ring-2 focus:ring-black transition-all min-h-[160px] resize-none";
 
-            <h2 className="container mx-auto px-4 font-display text-5xl md:text-5xl uppercase text-white leading-tight text-center mb-12">
-                Preencha o formulário <span className="text-neon">e tire suas dúvidas!</span>
-            </h2>
-            <div className="container mx-auto px-4 relative z-10">
-                <div className="grid lg:grid-cols-2 gap-16">
-                    <div>
-                        <p className="mt-6 text-gray-400 text-lg max-w-md">
-                            Entre em contato e descubra como podemos elevar o nível da sua marca com estratégias ousadas.
-                        </p>
+    return (
+        <section id="contact" className="pt-24 bg-neon relative overflow-hidden text-black">
+            {/* Top black triangle/ribbon effect */}
+            <div className="absolute top-0 left-0 w-full h-[40px] md:h-[60px] pointer-events-none">
+                <svg viewBox="0 0 200 40" fill="currentColor" className="text-background w-full h-full" preserveAspectRatio="none">
+                    <polygon points="0,0 200,0 100,40" />
+                </svg>
+            </div>
+
+            <div className="container mx-auto px-4 relative z-10 pt-8">
+                <h2 className="font-display text-5xl md:text-5xl uppercase text-slate-800 leading-tight text-center mb-16 italic font-bold">
+                    Preencha o formulário <span className="font-light">e tire suas dúvidas!</span>
+                </h2>
+
+                <div className="grid lg:grid-cols-2 gap-12 lg:gap-24">
+                    {/* Left Column: Info & Map */}
+                    <div className="flex flex-col gap-10">
+                        <div className="grid sm:grid-cols-2 gap-8">
+                            {/* Info Item 1 */}
+                            <div className="flex items-start gap-4">
+                                <div className="bg-white rounded-full p-3 flex-shrink-0 shadow-sm mt-1">
+                                    <Phone className="w-6 h-6 text-[#1e1e1e] fill-current" />
+                                </div>
+                                <div>
+                                    <h3 className="font-bold italic text-lg leading-tight">Fale conosco:</h3>
+                                    <p className="italic text-sm mt-1">(14) 12345-6789 / (14) 12345-6789</p>
+                                </div>
+                            </div>
+
+                            {/* Info Item 2 */}
+                            <div className="flex items-start gap-4">
+                                <div className="bg-white rounded-full p-3 flex-shrink-0 shadow-sm mt-1">
+                                    <Mail className="w-6 h-6 text-[#1e1e1e] fill-current" />
+                                </div>
+                                <div>
+                                    <h3 className="font-bold italic text-lg leading-tight">Mande-nos um email:</h3>
+                                    <p className="italic text-sm mt-1">contato@loremipsum.com.br</p>
+                                </div>
+                            </div>
+
+                            {/* Info Item 3 */}
+                            <div className="flex items-start gap-4">
+                                <div className="bg-white rounded-full p-3 flex-shrink-0 shadow-sm mt-1">
+                                    <Home className="w-6 h-6 text-[#1e1e1e] fill-current" />
+                                </div>
+                                <div>
+                                    <p className="italic text-sm leading-tight">
+                                        Rua Lorem Ipsum, 999, Bairro Lorem<br />
+                                        São Paulo - SP / <span className="font-bold">CEP: 02421-070</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            {/* Info Item 4 */}
+                            <div className="flex items-start gap-4">
+                                <div className="bg-white rounded-full p-3 flex-shrink-0 shadow-sm mt-1">
+                                    <Clock className="w-6 h-6 text-[#1e1e1e] fill-current" />
+                                </div>
+                                <div>
+                                    <p className="italic text-sm leading-tight">
+                                        Atendimento de <span className="font-bold">Seg. à Sex.</span><br />
+                                        das <span className="font-bold">07:30 às 17:30hrs</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Map Image Section */}
+                        <div className="w-full h-[250px] bg-[#e5e3df] rounded-[2rem] overflow-hidden shadow-sm">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1975870295173!2d-46.6586616!3d-23.5613312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%20-%20S%C3%A3o%20Paulo%2C%20SP!5e0!3m2!1sen!2sbr!4v1700000000000!5m2!1sen!2sbr"
+                                width="100%"
+                                height="100%"
+                                style={{ border: 0 }}
+                                allowFullScreen
+                                loading="lazy"
+                                referrerPolicy="no-referrer-when-downgrade"
+                            />
+                        </div>
                     </div>
 
-                    <Card className="bg-zinc-900/50 backdrop-blur-md border-white/10 p-8 md:p-12">
-                        <form action={handleSubmit} className="space-y-6">
-                            <div className="grid md:grid-cols-2 gap-6">
-                                <Input name="name" placeholder="Seu Nome" required disabled={loading} />
-                                <Input name="email" placeholder="Seu Email" type="email" required disabled={loading} />
-                            </div>
-                            <Input name="subject" placeholder="Assunto" disabled={loading} />
-                            <div className="space-y-2">
-                                <textarea
-                                    name="message"
-                                    className="w-full bg-card border border-white/10 text-white p-4 font-sans focus:border-neon focus:outline-none focus:ring-1 focus:ring-neon transition-all min-h-[150px] placeholder:text-gray-600"
-                                    placeholder="Sua Mensagem"
-                                    required
+                    {/* Right Column: Form */}
+                    <div>
+                        <form action={handleSubmit} className="space-y-4">
+                            <input
+                                name="name"
+                                placeholder="Digite seu nome:"
+                                required
+                                disabled={loading}
+                                className={inputClasses}
+                            />
+
+                            <input
+                                name="email"
+                                placeholder="Digite seu e-mail:"
+                                type="email"
+                                required
+                                disabled={loading}
+                                className={inputClasses}
+                            />
+
+                            <div className="flex gap-4">
+                                <input
+                                    name="ddd"
+                                    placeholder="DDD"
+                                    maxLength={2}
                                     disabled={loading}
+                                    className={`${inputClasses} w-24 text-center px-2`}
+                                />
+                                <input
+                                    name="phone"
+                                    placeholder="Digite seu número"
+                                    disabled={loading}
+                                    className={`${inputClasses} flex-1`}
                                 />
                             </div>
 
+                            <textarea
+                                name="message"
+                                placeholder="Digite sua mensagem"
+                                required
+                                disabled={loading}
+                                className={textareaClasses}
+                            />
+
+                            <div className="flex justify-between items-end mt-4">
+                                <label className="flex items-center gap-3 cursor-pointer pl-2">
+                                    <input
+                                        type="checkbox"
+                                        required
+                                        className="w-5 h-5 accent-neon appearance-none border-2 border-white rounded-full bg-white checked:bg-neon checked:border-white transition-all ring-2 ring-transparent checked:ring-white relative after:content-[''] after:absolute after:inset-[2px] after:rounded-full after:bg-neon checked:after:bg-[#a6cc00]"
+                                    />
+                                    <span className="italic text-sm">
+                                        Li e concordo com as <span className="font-bold underline decoration-2 underline-offset-2">Políticas de Privacidade</span> deste site.
+                                    </span>
+                                </label>
+                            </div>
+
                             {status?.error && (
-                                <p className="text-red-500 text-sm">{status.error}</p>
+                                <p className="text-red-700 font-bold italic mt-2 text-center">{status.error}</p>
                             )}
                             {status?.success && (
-                                <p className="text-neon text-sm">{status.success}</p>
+                                <p className="text-green-800 font-bold italic mt-2 text-center">{status.success}</p>
                             )}
 
-                            <Button className="w-full text-lg" size="lg" disabled={loading}>
-                                {loading ? 'Enviando...' : 'Enviar Mensagem'}
-                            </Button>
+                            <div className="flex justify-end mt-6 pr-4">
+                                <button
+                                    type="submit"
+                                    disabled={loading}
+                                    className="bg-[#1e1e1e] text-white font-sans font-bold uppercase tracking-widest px-12 py-3 lg:px-16 lg:py-4 rounded-full hover:bg-black transition-all disabled:opacity-50 mt-4"
+                                >
+                                    {loading ? 'Enviando...' : 'Enviar'}
+                                </button>
+                            </div>
                         </form>
-                    </Card>
+                    </div>
                 </div>
             </div>
         </section>

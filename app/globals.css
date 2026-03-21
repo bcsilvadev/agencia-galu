@@ -1,21 +1,47 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'Cadillac';
+  src: url('/cadillac/Cadillac%20PERSONAL%20USE.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Round8';
+  src: url('/round-8-font/round8-four.otf') format('opentype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Akceler';
+  src: url('/Akceler-Font-Family/AkcelerA.ttf') format('truetype');
+  font-display: swap;
+}
+
 @theme {
   --font-anton: var(--font-anton);
   --font-inter: var(--font-inter);
 
-  --color-neon: #eeff3c;
+  --color-neon: #d9e435;
   --color-background: #272526;
   --color-foreground: #ededed;
   --color-card: #1E1E1E;
 
   --font-display: var(--font-anton);
   --font-sans: var(--font-inter);
+  
+  --font-cadillac: 'Cadillac', sans-serif;
+  --font-round8: 'Round8', sans-serif;
+  --font-akceler: 'Akceler', sans-serif;
 }
 
 :root {
   --background: #272526;
   --foreground: #ededed;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {

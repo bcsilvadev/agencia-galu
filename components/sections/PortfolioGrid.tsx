@@ -16,14 +16,14 @@ export function PortfolioGrid({ items = [] }: { items?: any[] }) {
     if (items.length === 0) return null;
 
     return (
-        <section id="portfolio" className="py-24 bg-zinc-950">
+        <section id="portfolio" className="py-24">
             <div className="container mx-auto px-4">
-                <div className="mb-16 flex items-end justify-between">
+                <div className="mb-16 flex items-end justify-center">
                     <div>
-                        <h2 className="font-display text-5xl uppercase text-white">
-                            Nosso <span className="text-neon">Portfólio</span>
+                        <h2 className="font-display text-5xl uppercase">
+                            <span className="text-neon font-round8 text-8xl"><i className="font-cadillac pr-4">I</i>mpacto</span>
+                            <span className="text-white font-round8 text-8xl"><i className="font-cadillac pr-4">G</i>alo</span>
                         </h2>
-                        <p className="mt-4 text-gray-400">Projetos recentes que fizeram barulho.</p>
                     </div>
                 </div>
 
