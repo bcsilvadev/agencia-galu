@@ -13,7 +13,7 @@ export function HeroCarousel({ items = [] }: { items?: any[] }) {
         <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
             {bgImage && (
                 <div
-                    className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+                    className="absolute inset-0 bg-cover xs:bg-contain bg-center bg-no-repeat"
                     style={{ backgroundImage: `url(${bgImage})` }}
                 />
             )}

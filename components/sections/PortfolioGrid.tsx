@@ -21,8 +21,8 @@ export function PortfolioGrid({ items = [] }: { items?: any[] }) {
                 <div className="mb-16 flex items-end justify-center">
                     <div>
                         <h2 className="font-display uppercase">
-                            <span className="text-neon font-round8 text-9xl"><i className="font-cadillac pr-4">I</i>mpacto</span>
-                            <span className="text-white font-round8 text-9xl"><i className="font-cadillac pr-4">G</i>alo</span>
+                            <span className="text-neon font-round8 text-6xl md:text-9xl"><i className="font-cadillac pr-4">I</i>mpacto</span>
+                            <span className="text-white font-round8 text-6xl md:text-9xl"><i className="font-cadillac pr-4">G</i>alo</span>
                         </h2>
                     </div>
                 </div>
@@ -66,11 +66,11 @@ export function PortfolioGrid({ items = [] }: { items?: any[] }) {
                 </div>
 
                 <h3 className="font-display text-center text-neon mt-32 uppercase">
-                    <span className="font-round8 text-8xl"><i className="text-white font-cadillac text-shadow-lg">C</i>Urtiu?</span>
-                    <span className="font-round8 text-8xl"><i className="text-white font-cadillac text-shadow-lg">V</i>amos</span>
-                    <span className="font-round8 text-8xl"><i className="text-white font-cadillac text-shadow-lg">I</i>mpactar</span>
+                    <span className="font-round8 text-5xl md:text-8xl"><i className="text-white font-cadillac text-shadow-lg">C</i>Urtiu?</span>
+                    <span className="font-round8 text-5xl md:text-8xl"><i className="text-white font-cadillac text-shadow-lg">V</i>amos</span>
+                    <span className="font-round8 text-5xl md:text-8xl"><i className="text-white font-cadillac text-shadow-lg">I</i>mpactar</span>
                     <br />
-                    <span className="text-white text-8xl">Juntos</span>
+                    <span className="text-white text-5xl md:text-8xl">Juntos</span>
                 </h3>
             </div>
         </section>

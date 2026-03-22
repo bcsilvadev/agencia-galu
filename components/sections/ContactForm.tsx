@@ -37,8 +37,8 @@ export function ContactForm() {
             </div>
 
             <div className="container mx-auto px-4 relative z-10 pt-8">
-                <h2 className="font-display text-5xl md:text-5xl uppercase text-slate-800 leading-tight text-center mb-16 italic font-bold">
-                    Preencha o formulário <span className="font-light">e tire suas dúvidas!</span>
+                <h2 className="font-akcelerB-light text-5xl md:text-5xl text-center mb-16">
+                    <span className="font-akcelerB-bold">Preencha o formulário</span> e tire suas dúvidas!
                 </h2>
 
                 <div className="grid lg:grid-cols-2 gap-12 lg:gap-24">
