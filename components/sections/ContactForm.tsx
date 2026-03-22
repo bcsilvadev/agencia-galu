@@ -30,7 +30,6 @@ export function ContactForm() {
 
     return (
         <section id="contact" className="pt-24 bg-neon relative overflow-hidden text-black">
-            {/* Top black triangle/ribbon effect */}
             <div className="absolute top-0 left-0 w-full h-[40px] md:h-[60px] pointer-events-none">
                 <svg viewBox="0 0 200 40" fill="currentColor" className="text-background w-full h-full" preserveAspectRatio="none">
                     <polygon points="0,0 200,0 100,40" />
@@ -135,13 +134,14 @@ export function ContactForm() {
                                     placeholder="DDD"
                                     maxLength={2}
                                     disabled={loading}
-                                    className={`${inputClasses} w-24 text-center px-2`}
+                                    className={`bg-white text-black px-6 py-4 rounded-full font-sans italic font-bold placeholder:text-black placeholder:italic placeholder:font-bold focus:outline-none focus:ring-2 focus:ring-black transition-all
+                                     text-center`}
                                 />
                                 <input
                                     name="phone"
                                     placeholder="Digite seu número"
                                     disabled={loading}
-                                    className={`${inputClasses} flex-1`}
+                                    className={`${inputClasses} flex-3`}
                                 />
                             </div>
 

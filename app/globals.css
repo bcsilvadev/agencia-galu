@@ -18,6 +18,54 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Akceler-Light';
+  src: url('/Akceler-Font-Family/AkcelerA-Light.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Akceler-Thin';
+  src: url('/Akceler-Font-Family/AkcelerA-Thin.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Akceler-Bold';
+  src: url('/Akceler-Font-Family/AkcelerA-Bold.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Akceler-ExtraBold';
+  src: url('/Akceler-Font-Family/AkcelerA-ExtraBold.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Akceler-Black';
+  src: url('/Akceler-Font-Family/AkcelerA-Black.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Akceler-Black';
+  src: url('/Akceler-Font-Family/AkcelerA-Black.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AkcelerB-Bold';
+  src: url('/Akceler-Font-Family/AkcelerB-Bold.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AkcelerB-Light';
+  src: url('/Akceler-Font-Family/AkcelerB-Light.ttf') format('truetype');
+  font-display: swap;
+}
+
 @theme {
   --font-anton: var(--font-anton);
   --font-inter: var(--font-inter);
@@ -27,12 +75,19 @@
   --color-foreground: #ededed;
   --color-card: #1E1E1E;
 
-  --font-display: var(--font-anton);
-  --font-sans: var(--font-inter);
-  
   --font-cadillac: 'Cadillac', sans-serif;
   --font-round8: 'Round8', sans-serif;
   --font-akceler: 'Akceler', sans-serif;
+  --font-akceler-light: 'Akceler-Light', sans-serif;
+  --font-akceler-thin: 'Akceler-Thin', sans-serif;
+  --font-akceler-bold: 'Akceler-Bold', sans-serif;
+  --font-akceler-extrabold: 'Akceler-ExtraBold', sans-serif;
+  --font-akceler-black: 'Akceler-Black', sans-serif;
+  --font-akcelerB-bold: 'AkcelerB-Bold', sans-serif;
+  --font-akcelerB-light: 'AkcelerB-Light', sans-serif;
+
+  --font-display: var(--font-akcelerB-light);
+  --font-sans: var(--font-akcelerB-bold);
 }
 
 :root {

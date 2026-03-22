@@ -48,8 +48,13 @@ const services = [
 
 export function ServicesSection() {
   return (
-    <section className="py-24">
+    <section id="services" className="py-24">
       <div className="container mx-auto px-4">
+        <h3 className="text-white text-center mb-16 lowercase">
+          <span className="font-akceler-light">Um <span className="font-akceler-bold">duo criativo</span>, que <span className="font-akceler-bold text-neon">conhece, vive e respira</span> marketing ativo. São <span className="font-akceler-bold text-neon">10 anos</span> <span className="font-akceler-bold">de experiência</span>, muitas ações criadas e inúmeras
+            vizualizações geradas. Essa é a vida de <span className="font-akceler-bold text-neon">Gabriel e Yuri</span>, idealizadores da <span className="font-akceler-bold">Galu Studios</span>, um lugar de <span className="font-akceler-bold text-neon">muitas soluções criativas</span>
+            <span className="font-akceler-bold">pensadas em </span><span className="font-akceler-bold text-neon">impacto, performance e propósito.</span></span>
+        </h3>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((service, index) => (
             <div
